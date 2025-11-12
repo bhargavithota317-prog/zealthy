@@ -1,0 +1,56 @@
+# Zealthy Backend
+
+FastAPI backend for the Zealthy application.
+
+## Setup
+
+1. Create a virtual environment:
+```bash
+python -m venv venv
+```
+
+2. Activate the virtual environment:
+```bash
+# Windows
+venv\Scripts\activate
+
+# Linux/Mac
+source venv/bin/activate
+```
+
+3. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+4. Create a `.env` file:
+```bash
+cp .env.example .env
+```
+
+5. Run the development server:
+```bash
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+```
+
+## API Documentation
+
+Once the server is running, visit:
+- Swagger UI: http://localhost:8000/docs
+- ReDoc: http://localhost:8000/redoc
+
+## Project Structure
+
+```
+backend/
+├── app/
+│   ├── api/
+│   │   ├── endpoints/     # API endpoint modules
+│   │   └── routes.py      # Router configuration
+│   ├── core/
+│   │   └── config.py      # App configuration
+│   └── __init__.py
+├── main.py                # Application entry point
+├── requirements.txt       # Python dependencies
+└── .env.example          # Environment variables template
+```
